@@ -1,4 +1,3 @@
-# 🔖 Gestión de Marcadores
 
 No pierdas tus páginas favoritas. Panda tiene un sistema de marcadores guardado localmente en tu equipo.
 

@@ -1,6 +1,6 @@
 ### ⚙️ Cómo personalizar Panda (Temas y Buscadores)
 
-```markdown
+
 # ⚙️ Cómo personalizar Panda
 
 Panda está diseñado para adaptarse a tu estilo. Todo se gestiona desde el **Panel de Ajustes** (icono de engranaje ⚙️).

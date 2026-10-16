@@ -1,4 +1,3 @@
-# 🧠 Usando ErikAI mientras navegas
 
 Una de las características estrella de Panda es su integración nativa con **ErikAI**.
 

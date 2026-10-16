@@ -1,4 +1,3 @@
-# 🔄 Sistema de Actualizaciones OTA (Over-The-Air)
 
 Panda incluye un sistema de autoinstalación de actualizaciones construido directamente con Node.js, sin necesidad de instaladores complejos.
 

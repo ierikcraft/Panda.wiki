@@ -1,4 +1,4 @@
-# 🚀 Instalación y Primeros Pasos
+
 
 ¡Bienvenido a Panda! En esta guía aprenderás cómo instalar y dar tus primeros pasos en el navegador.
 

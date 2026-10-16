@@ -1,4 +1,3 @@
-# 🛠️ Arquitectura y Código Fuente
 
 Panda está construido utilizando **Electron**, lo que permite usar tecnologías web para crear una aplicación de escritorio nativa.
 
